@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Radar de Passagens</title>
+  <meta name="description" content="Radar particular de preços de passagens.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#1b1f27">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b0d11">
+  <meta name="format-detection" content="telephone=no, date=no, address=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Radar">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icones/icone.svg" type="image/svg+xml">
+  <link rel="icon" href="./icones/icone-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icones/apple-touch-icon.png">
+  <link rel="stylesheet" href="./estilo.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a id="pular" class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <p id="demo" class="demo" hidden>DEMONSTRAÇÃO: preços fictícios</p>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#/">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path class="brand-arc" d="M4 16a12 12 0 0 1 12 12"/>
+          <path class="brand-arc" d="M4 9a19 19 0 0 1 19 19"/>
+          <circle class="brand-dot" cx="5.5" cy="26.5" r="2.5"/>
+          <path class="brand-plane" transform="translate(24 8) rotate(45) scale(.72) translate(-12 -12)" d="M12 2c1 0 1.6 1.2 1.6 2.6V9l8.4 5.2v2l-8.4-2.6v4.8l2.6 2V22L12 20.8 7.8 22v-1.6l2.6-2v-4.8L2 16.2v-2L10.4 9V4.600C10.400 3.200 11 2 12 2z"/>
+        </svg>
+        <span>Radar de Passagens</span>
+      </a>
+      <nav id="menu" aria-label="Principal" hidden><a id="link-como" class="top-link" href="#/como-funciona">Como funciona</a></nav>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <p class="loading">Abrindo o Radar…</p>
+    <noscript><p>Ligue o JavaScript do navegador para abrir o Radar.</p></noscript>
+  </main>
+  <div id="voz" class="sr-only" role="status" aria-live="polite"></div>
+  <p id="recado" class="toast" hidden></p>
+</body>
+</html>
